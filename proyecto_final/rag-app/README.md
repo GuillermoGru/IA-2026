@@ -88,7 +88,7 @@ flowchart TD
 
 ### 1. Entrar a la carpeta del repositorio
 ```bash
-cd rag-app-github
+cd rag-app
 ```
 *(o el nombre de la carpeta donde clonaste/descargaste el repositorio).*
 
