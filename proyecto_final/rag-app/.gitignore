@@ -1,0 +1,18 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Persistencia local de ChromaDB / índices vectoriales
+chroma/
+chroma_db/
+faiss_index/
+*.sqlite3
